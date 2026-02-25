@@ -1,0 +1,113 @@
+/* ===== APP CONTAINER ===== */
+.app-container {
+  font-family: 'Segoe UI', sans-serif;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  color: #333;
+}
+
+/* ===== CONTROLS BAR (FLEXBOX) ===== */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* ===== TABLE STYLING ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+th {
+  background-color: #f1f1f1;
+  font-weight: 600;
+}
+
+/* ===== ROW INTERACTION ===== */
+.selected-row {
+  background-color: #e7f3ff !important;
+  font-weight: bold;
+}
+
+tr:hover {
+  background-color: #fafafa;
+}
+
+/* ===== BADGES ===== */
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: white;
+  font-size: 0.85em;
+  font-weight: bold;
+}
+
+.high-attendance {
+  background-color: #2ecc71;
+}
+
+.low-attendance {
+  background-color: #e74c3c;
+}
+
+/* ===== INPUT ===== */
+input[type="text"] {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  flex-grow: 1;
+}
+
+/* ===== BUTTONS ===== */
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.btn-filter {
+  background: #eee;
+  color: #333;
+}
+
+.btn-active {
+  background: #3498db;
+  color: white;
+}
+
+.btn-sort {
+  background: #f39c12;
+  color: white;
+}
+
+/* ===== CHECKBOX LABEL ===== */
+.checkbox-label {
+  margin-left: auto;
+  font-size: 0.9em;
+}
